@@ -17,7 +17,7 @@ The set of terms available in a given entry field are determined by term filters
 ### Creating a term filter
 Open the Search Panel from View > Ontology > Search Panel.  Configure the search to specify the needed terms - you can test the result by performing the search with the Search button.  Save the filter by pressing the disk icon.  Here is an example of a term filter used for the entity field in the Phenoscape configuration:
 
-![Phenex entity filter example](https://wiki.phenoscape.org/wg/phenoscape/images/8/8d/Phenex_entity_filter.png)
+![Phenex entity filter example](http://phenex.phenoscape.org/images/Phenex_entity_filter.png)
 
 ### Configuring entry fields
 To configure a particular entry field, place a filter file with the appropriate name in the Filters folder within the [Phenex settings folder](#locating-the-phenex-settings-folder). You may need to create the Filters folder. You will need to relaunch Phenex for the new filters to take effect.  The following types of entry fields are available:
@@ -50,7 +50,7 @@ Phenex uses the NeXML file format for evolutionary data.  NEXUS formatted phylog
 1. Download the archive of the plugin (ignore the source code archive unless you want to build it from source).
 2. If you use the command line, unzip the archive from within the Mesquite application folder (usually created as `Mesquite_Folder`). The components of the plugin should automatically end up in the right places.
 3. If you use Finder or a similar graphical file navigation tool, expand the archive (usually a double-click), and then move the _contents_ of the `mesquite/` and `org/` folders into the correspondingly named folders in the Mesquite application folder (usually created as `Mesquite_Folder`). See the following screenshots for illustration:
-![NeXML plugin configuration](http://wiki.phenoscape.org/wg/phenoscape/images/2/2e/Nexml_plugin.png)
+![NeXML plugin configuration](http://phenex.phenoscape.org/images/Nexml_plugin.png)
 
 ## Entering polymorphic or uncertain state values
 The Phenex matrix editor can handle entry of polymorphic or uncertain state values within cells. In order to enter multiple states in a single cell,you must use the matrix "quick editor". Just beneath the matrix view, there is a checkbox titled "Use quick editor". After enabling this setting, when you click to edit a cell, instead of popping up a states menu, the cell will become an editable text field, which operates very much like the matrix cell editor in Mesquite. Here you can simply type the symbol of the state you want to enter. If you want to enter a polymorphism of states 0 and 1, simply enter "0&1" (no spaces). For an uncertainty, use a slash: "0/1".

@@ -5,7 +5,7 @@ Phenex is an application for annotating character matrix files with ontology ter
 [Phenex releases](https://github.com/phenoscape/Phenex/releases) may include installers for certain platforms. To install Phenex on platforms for which the desired release does not contain an installer, the software needs to be built from source. Details can be found in the [README](https://github.com/phenoscape/Phenex/blob/master/README.md).
 
 ## Release Notes
-See the [https://github.com/phenoscape/Phenex/releases Phenex release history] for the list of issues addressed in each version.
+See the [Phenex release history](https://github.com/phenoscape/Phenex/releases) for the list of issues addressed in each version.
 
 ## Using Phenex
 

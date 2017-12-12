@@ -45,7 +45,12 @@ The Phenex settings folder contains cached copies of downloaded ontology files, 
 
 This introductory screencast demonstrates how to create, open and save files in Phenex: <https://www.youtube.com/watch?v=4y68PehOnSo>.
 
-Phenex uses the NeXML file format for evolutionary data.  NEXUS formatted phylogenetic matrices can be converted to NeXML format by using the NeXML plugin within Mesquite. Please see the [instructions for configuring Mesquite with the NeXML plugin](https://wiki.phenoscape.org/wiki/Configuring_Mesquite_with_the_NeXML_plugin)
+Phenex uses the NeXML file format for evolutionary data.  NEXUS formatted phylogenetic matrices can be converted to NeXML format by using the NeXML plugin within Mesquite. The plugin is available from the [nexml/nexml-java repository releases](https://github.com/nexml/nexml.java/releases/tag/mesquite-nexml-v0.1), currently as v0.1. To install the plugin, follow these steps:
+
+1. Download the archive of the plugin (ignore the source code archive unless you want to build it from source).
+2. If you use the command line, unzip the archive from within the Mesquite application folder (usually created as `Mesquite_Folder`). The components of the plugin should automatically end up in the right places.
+3. If you use Finder or a similar graphical file navigation tool, expand the archive (usually a double-click), and then move the _contents_ of the `mesquite/` and `org/` folders into the correspondingly named folders in the Mesquite application folder (usually created as `Mesquite_Folder`). See the following screenshots for illustration:
+![NeXML plugin configuration](http://wiki.phenoscape.org/wg/phenoscape/images/2/2e/Nexml_plugin.png)
 
 ## Entering polymorphic or uncertain state values
 The Phenex matrix editor can handle entry of polymorphic or uncertain state values within cells. In order to enter multiple states in a single cell,you must use the matrix "quick editor". Just beneath the matrix view, there is a checkbox titled "Use quick editor". After enabling this setting, when you click to edit a cell, instead of popping up a states menu, the cell will become an editable text field, which operates very much like the matrix cell editor in Mesquite. Here you can simply type the symbol of the state you want to enter. If you want to enter a polymorphism of states 0 and 1, simply enter "0&1" (no spaces). For an uncertainty, use a slash: "0/1".

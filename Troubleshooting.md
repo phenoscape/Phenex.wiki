@@ -6,6 +6,6 @@ After launching Phenex, Java can sometimes be a little slow to start up.  If you
 
 Local copies of ontology files can become corrupted, causing Phenex to display a warning about "dangling" terms on start-up. Note that the warning about danglers can also indicate a valid ontology change related to merging of terms from a recent ontology update.
 
-To remove local copies of ontologies from your Phenex directory, delete all files within the “Ontology Cache” folder on your computer. This folder can be found within the [Phenex settings folder](Using-Phenex).
+To remove local copies of ontologies from your Phenex directory, delete all files within the “Ontology Cache” folder on your computer. This folder can be found within the [Phenex settings folder](Using-Phenex#locating-the-phenex-settings-folder).
 
 Phenex will then download new copies of the ontology files on startup.
